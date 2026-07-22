@@ -1,0 +1,14 @@
+{
+  "name": "underdark-buddies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Underdark Buddies public web build with simple username/password auth and cloud saves.",
+  "type": "commonjs",
+  "dependencies": {
+    "@upstash/redis": "^1.38.0",
+    "@vercel/blob": "^2.5.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.3"
+  }
+}
