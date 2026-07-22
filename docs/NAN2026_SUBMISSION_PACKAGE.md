@@ -13,7 +13,7 @@
 | 플레이 가능한 빌드 및 전체 소스 | 준비 가능 | `/home/soopkon/agents/projects/loglike` 전체를 GitHub 저장소로 공개/제출. 웹 배포 URL은 GitHub Pages/Vercel 중 하나로 연결 |
 | 30~60초 실제 플레이 영상 | 필요 | 로비 → 캐릭터 선택 → 1층 전투 → 상자/보스/계단 또는 랭킹 탭까지 실제 플레이 화면 녹화 |
 | 게임 소개 및 설명 PDF | 초안 작성 | `docs/GAME_INTRO.md`를 PDF로 내보내기 |
-| AI 활용 기술 문서 PDF | 초안 작성 / 확인 필요 | `docs/AI_USAGE.md`의 `[팀 확인 필요]` 항목 보완 후 PDF로 내보내기 |
+| AI 활용 기술 문서 PDF | 완료 | `docs/AI_USAGE.md` / `docs/AI_USAGE.pdf` |
 | 팀원 롤 기술서 | 개인이면 생략 | 팀 참가 시 별도 `docs/TEAM_ROLES.md` 작성 |
 
 ## 심사위원에게 보여줄 핵심 5개
@@ -31,7 +31,7 @@
 - [ ] README에 실행 방법과 배포 URL 최신화
 - [ ] 30~60초 실제 플레이 영상 업로드
 - [ ] `GAME_INTRO.md` PDF 변환
-- [ ] `AI_USAGE.md`의 `[팀 확인 필요]` 항목 보완 후 PDF 변환
+- [x] `AI_USAGE.md` 정리 및 `AI_USAGE.pdf` 변환
 - [ ] 외부 에셋 출처/라이선스가 `CREDITS.md`와 AI 활용 문서에 함께 명시됐는지 확인
 - [ ] 접수 마감 전 GitHub/YouTube/배포 URL 접근성 확인
 

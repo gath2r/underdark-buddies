@@ -10,7 +10,8 @@ NAN2026 제출 패키지
 - `docs/SUBMISSION.md`: 제출 안내 및 요구 제출물 매핑
 - `docs/SUBMISSION_CHECKLIST.md`: 제출 전 실행/영상/PDF/시크릿 체크리스트
 - `docs/GAME_INTRO.md`: 게임 소개 및 설명 PDF 원본
-- `docs/AI_USAGE.md`: AI 활용 기술 문서 PDF 원본 (`[팀 확인 필요]` 항목 보완 후 변환)
+- `docs/AI_USAGE.md`: AI 활용 기술 문서 PDF 원본
+- `docs/GAME_INTRO.pdf`, `docs/AI_USAGE.pdf`: 제출용 PDF
 - `docs/NAN2026_SUBMISSION_PACKAGE.md`: 전체 포지셔닝/45초 영상 구성/확장 방향 요약
 
 실행 방법
